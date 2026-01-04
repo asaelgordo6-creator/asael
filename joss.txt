@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Te amo, Amor 💜</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(180deg, #f6e6ff, #fde2e4);
+      font-family: 'Georgia', serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.88);
+      border-radius: 25px;
+      padding: 45px 55px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      position: relative;
+      max-width: 420px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #7b3fa1;
+      margin-bottom: 5px;
+    }
+
+    .name {
+      font-size: 1.6rem;
+      color: #a05acb;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #9b4dcc;
+      margin-bottom: 25px;
+    }
+
+    /* Flor de Enredados (Gota Solar) */
+    .flower {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff6a9 20%, #ffd400 60%, #f4b400 100%);
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.9);
+      animation: glow 3s ease-in-out infinite;
+      position: relative;
+    }
+
+    .flower::before, .flower::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: inherit;
+      top: 0;
+      left: 0;
+      transform: rotate(45deg);
+      opacity: 0.9;
+    }
+
+    .flower::after {
+      transform: rotate(90deg);
+    }
+
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.7); }
+      50% { box-shadow: 0 0 45px rgba(255, 215, 0, 1); }
+    }
+
+    /* Cabello de Rapunzel */
+    .hair {
+      position: absolute;
+      top: -70px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 200px;
+      height: 140px;
+      background: linear-gradient(180deg, #f7d046, #e6b800);
+      border-radius: 0 0 100px 100px;
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #ffd6ff;
+      border-radius: 50%;
+      animation: sparkle 4s infinite;
+    }
+
+    @keyframes sparkle {
+      0% { opacity: 0; transform: scale(0.5); }
+      50% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(0.5); }
+    }
+
+    .hint {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Música romántica -->
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_2c7b4f6d4b.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <div class="hair"></div>
+    <h1>Te amo</h1>
+    <div class="name">Amor 💜</div>
+    <div class="subtitle">Como en un cuento de Rapunzel ✨</div>
+    <div class="flower"></div>
+    <div class="hint">(Activa el sonido 🔊)</div>
+  </div>
+
+  <!-- Chispitas mágicas -->
+  <div class="sparkle" style="top:20%; left:30%;"></div>
+  <div class="sparkle" style="top:60%; left:70%; animation-delay:1s;"></div>
+  <div class="sparkle" style="top:40%; left:80%; animation-delay:2s;"></div>
+  <div class="sparkle" style="top:70%; left:20%; animation-delay:3s;"></div>
+
+</body>
+</html>
